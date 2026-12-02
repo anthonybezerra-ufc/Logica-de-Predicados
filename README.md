@@ -3,7 +3,7 @@ Trabalho Final da Disciplina Lógica para Computação 2026.2 da Faculdade Feder
 
 ## Problema inicial
 
-Cinco lutadores de artes marciais diferentes estão lado a lado conversandosobre luta. Siga as dicas e use a lógica para descobrir qual arte marcial cada um deles pratica. Suatarefa é encontrar todas as informações a partir das dicas dadas
+Cinco lutadores de artes marciais diferentes estão lado a lado conversando sobre luta. Siga as dicas e use a lógica para descobrir qual arte marcial cada um deles pratica. Sua tarefa é encontrar todas as informações a partir das dicas dadas
 
 ### O que sabemos
 
@@ -31,7 +31,7 @@ nessa ordem.
 * O homem de 25 anos está ao lado do lutador faixa Azul.
 * O homem de 1,85 m está em algum lugar à direita do lutador faixa Verde.
 
-### o que queremos saber
+### O que queremos saber
 
 A consulta deve retornar a configuração completa para cada lutador. Para cada um dos itens citados
 existem as 5 seguintes opções:
