@@ -1,5 +1,5 @@
 # Lógica-de-Predicados
-Trabalho Final da Disciplina Lógica para Computação 2026.2 da Faculdade Federal do Ceará Campus Crateús curso Bacharel em Ciência da computação 
+Trabalho Final da disciplina Lógica para Computação 2026.2 da Faculdade Federal do Ceará Campus Crateús curso Bacharel em Ciência da computação 
 
 ## Problema inicial
 
